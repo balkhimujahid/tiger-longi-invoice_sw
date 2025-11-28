@@ -1,0 +1,102 @@
+body {position:relative;}
+.loading {
+	background-color: #000000;
+	height: 100%;
+	opacity: 0.5;
+	position: fixed;
+	top: 0;
+	width: 100%;
+	z-index: 99999;
+	color: #ffffff;
+}
+.loading img {
+	left: 50%;
+	position: absolute;
+	top: 50%;
+}
+.loading span {
+	left: 48%;
+	position: absolute;
+	top: 58%;
+}
+
+.page-content-wrapper .page-content{
+	padding-top:2px !important;
+}
+.page-header.navbar{
+	background: #ED6118;
+}
+.page-header.navbar .top-menu .navbar-nav > li.dropdown-user > .dropdown-toggle > .username{
+	color: #fff;
+}
+.page-header.navbar .top-menu .navbar-nav > li.dropdown-user.open > .dropdown-toggle > .username{
+	color:#f00;
+}
+.page-header.navbar .page-actions .btn-group .btn-sm{
+	background: #F6A40C;
+	/*#EC7619*/
+}
+.page-header.navbar .page-actions .btn-group .btn-sm:hover{
+	background: #FD8127;
+}
+.page-header.navbar .page-logo{
+	border-right: 1px solid #ccc;
+}
+.page-header.navbar .page-logo .logo-default {
+    margin: 20px 10px 0 10px !important ;
+}
+
+.form-group.form-md-line-input, .form-group.form-md-line-input .form-control{
+    width: 100% !important;
+}
+#orderTable .form-control{
+    
+    width: 100%;
+}
+#orderTable .quantity,#orderTable .gstQuantity{    
+    width: 70%;
+}
+.qtyType{
+    background: #E5E5E5;
+    padding: 5px;
+    cursor: pointer;
+}
+.qtyType#qtyKG{
+    border-right: 1px solid #ccc;
+}
+.qtyType.activeQty{
+    background: #ED6118;
+    color: #fff;
+}
+
+.ci-pagination {
+    /*margin: 2px 0;
+    white-space: nowrap;
+    display: inline-block;
+    padding-left: 0;
+    border-radius: 4px;*/
+
+    display: flex;
+    padding-left: 0;
+    list-style: none;
+    border-radius: 0.25rem;
+}
+
+.ci-pagination strong {
+    background-color: #007bff;
+    border-color: #007bff;
+    color: #fff;
+}
+.ci-pagination a, .ci-pagination strong {
+    position: relative;
+    display: inline;
+    padding: 6px 15px;
+    margin-left: -8px;
+    color: #fff;
+    background-color: #ED6118;
+    border: 1px solid #ddd;
+    text-decoration: none;
+}
+.ci-pagination a:hover, .ci-pagination strong{
+	background: #F6A40C;
+}

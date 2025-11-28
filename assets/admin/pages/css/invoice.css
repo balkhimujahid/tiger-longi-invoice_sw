@@ -1,0 +1,178 @@
+
+hr{
+    margin: 10px 0;
+}
+.ganeshJi{
+  float: left;
+    position: absolute;
+    top: 20px;
+    left: 0px;
+    width: 100px;
+}
+.tigerLogo{
+  width: 160px;
+    float: right;
+    position: absolute;
+    right: 10px;
+    top: 30px;
+}
+#invoiceType{
+  position: absolute;
+    right: 10px;
+    top: 0;
+}
+.invoice table {
+  /*margin: 30px 0 30px 0;*/
+  border-top: none !important;
+}
+.invoice table tr th {
+    background:#ED6118;
+    color: #fff;
+    border-top:none !important;
+    border-bottom:none !important;
+}
+.invoice table tr th, .invoice table tr td{
+    padding:5px;
+}
+.invoice table tr td p{
+    margin-bottom: 0;
+}
+.invoice .invoice-logo {
+  margin-bottom: 20px;
+}
+
+.invoice .invoice-logo p {
+  padding: 5px 0;
+  font-size: 35px;
+  line-height: 28px;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.invoice .invoice-logo p span {
+  display: block;
+  font-size: 14px;
+}
+
+.invoice .invoice-logo-space {
+  margin-bottom: 15px;
+}
+
+.invoice .invoice-payment strong {
+  margin-right: 5px;
+}
+
+.invoice .invoice-block {
+  text-align: right;
+}
+
+.invoice .invoice-block .amounts {
+  /*margin-top: 20px;*/
+  font-size: 14px;
+}
+
+.consigneeBox ul{
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding:5px;
+    height: 117px;
+}
+.consigneeBox ul li{
+    border-bottom: 1px solid #ccc;
+    padding: 5px;
+}
+.consigneeBox ul li h2{
+    margin: 0;
+}
+.tinAddressBox ul{
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    height: 117px;
+}
+.tinAddressBox ul li{
+    border-bottom: 1px solid #ccc;
+    padding: 5px;
+}
+.tinAddressBox ul li:last-child,.consigneeBox ul li:last-child{
+    border: none;
+}
+.thirdRaw{
+    padding-left: 15px;
+    padding-right:15px;
+}
+.thirdRaw .box {
+  padding-left: 0;
+  padding-right: 0;
+}
+.thirdRaw .box .info{
+  border: 1px solid #ccc;
+  min-height: 60px;
+  height: auto;
+  padding: 2px 6px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+.thirdRaw .box p{
+    /*border:1px solid #ccc;
+    border-radius: 5px;
+    padding: 6px;*/
+    margin-bottom: 0;
+}
+.amountWords{
+    background: #e7e7e7;
+    text-transform: capitalize;
+}
+.compVatTin p.vats b{
+    width: 180px;
+    float: left;
+}
+.terms ul{
+    padding-left:20px;
+    list-style: decimal;
+}
+.terms ul li{
+    font-size: 10px;
+}
+.bankDetails{
+    background-color: #f3c200;
+    padding:0px;
+}
+.bankDetails p{
+    font-weight: bold;
+    color: #f00;
+    font-size: 12px; 
+    margin: 0;
+    text-shadow: 0 0 1px #fff;
+    position: relative;
+    left: 10px;   
+}
+.align-right{
+    text-align: right;
+}
+.align-center{
+    text-align: center;
+}
+
+@page { size: auto;  margin:25px 20px 20px 20px; }
+
+@media print {
+  
+  .amountWords{
+      background-color: #e7e7e7 !important;
+      -webkit-print-color-adjust: exact; 
+  }
+  .bankDetails{
+      background-color: #f3c200 !important;
+      -webkit-print-color-adjust: exact; 
+      color: #f00 !important;
+  }
+  .bankDetails p{
+      color: #f00 !important;
+  }
+  .invoice table tr th {
+      background:#ED6118 !important;
+      -webkit-print-color-adjust: exact; 
+      color: #fff !important;
+  }
+  
+}

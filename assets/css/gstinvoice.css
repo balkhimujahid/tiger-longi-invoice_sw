@@ -1,0 +1,303 @@
+
+hr{
+    margin: 10px 0;
+}
+.ganeshJi{
+  float: left;
+    position: absolute;
+    top: 20px;
+    left: 0px;
+    width: 100px;
+}
+.tigerLogo{
+  width: 160px;
+    float: right;
+    position: absolute;
+    right: 10px;
+    top: 30px;
+}
+#invoiceType{
+  position: absolute;
+  right: 5px;
+  font-size: 11px;
+  top: 5px;
+}
+.invoice table {
+  /*margin: 30px 0 30px 0;*/
+  border-top: none !important;
+  margin-bottom: 5px;
+}
+.invoice table tr th {
+    background:#ED6118;
+    color: #fff;
+    border-top:none !important;
+    border-bottom:none !important;
+    vertical-align: middle;
+    font-size: 12px;
+    
+    text-transform: uppercase;
+}
+.invoice table tr td{
+    padding:5px;  
+}
+.invoice table tr td p{
+    margin-bottom: 0;
+}
+.invoice .invoice-logo {
+  margin-bottom: 5px;
+}
+
+.invoice .invoice-logo p {
+  padding: 5px 0;
+  font-size: 35px;
+  line-height: 28px;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.invoice .invoice-logo p span {
+  display: block;
+  font-size: 14px;
+}
+
+.invoice .invoice-logo-space {
+  margin-bottom: 15px;
+}
+
+.invoice .invoice-payment strong {
+  margin-right: 5px;
+}
+
+.invoice .invoice-block {
+  text-align: right;
+}
+
+.invoice .invoice-block .amounts {
+  /*margin-top: 20px;*/
+  font-size: 12px;
+}
+
+.billBody{
+  border:1px solid #222;
+}
+.billBody .row{
+  margin: 0;
+}
+.billBody .col-xs-6,.billBody .col-xs-12{
+  padding-right: 0px;
+  padding-left: 0px;
+}
+
+.billBody .topHeading h1{
+  text-align: center;
+  border-bottom: 1px solid #222;
+  font-size: 20px;
+  font-weight: 600;
+  padding: 3px 0;
+  margin: 0;
+}
+.firstRow,.secondRow,.thirdRow,.AmountRow,.amountInWords,.bankInfo,.totalListing{
+  border-bottom:1px solid #222;
+}
+.firstRow .col-xs-6:first-child,.secondRow .col-xs-6:first-child,.thirdRow .col-xs-6:first-child{
+  border-right: 1px solid #222;
+}
+.firstRow ul,.secondRow ul,.thirdRow ul, .compVatTin ul{
+  margin-bottom: 0;
+  padding: 2px 5px;
+}
+.firstRow ul li,.secondRow ul li,.thirdRow ul li,.compVatTin ul li{
+  font-size: 12px;
+}
+.secondRow h2{
+  margin: 0;
+  font-size: 13px;
+  font-weight: bold;
+  text-align: center;
+  border-bottom: 1px solid #222;
+  padding: 5px 0;
+}
+
+.stateCode{
+  float: right;
+  /*border: 1px solid #222;
+  border-bottom: none;*/
+  padding: 0 5px;
+}
+.stateCode b{
+  padding: 0 5px;
+  border-right: 1px solid;
+  margin-right: 5px;
+}
+.totalListing ul li{
+  font-size: 11px;
+}
+.totalListing ul li b{
+  float: left;
+}
+.totalListing ul li span{
+  float: right;   
+}
+.AmountRow{
+  border-top: 1px solid #222;
+}
+.AmountRow .col-xs-2{
+  text-align: center;
+  border-right: 1px solid #222;
+  font-size: 12px;
+  padding: 3px 0;
+}
+.AmountRow .col-xs-2:last-child{
+  border:none;
+}
+.AmountRow .col-xs-2 p{
+  margin: 0;
+}
+.amountInWords{
+  padding: 5px 0;
+  text-transform: capitalize;
+}
+.bankRupeesWords{
+  text-transform: capitalize;
+  background: #e7e7e7;
+  padding: 5px 0;
+  border-radius: 4px;
+}
+.bankRupeesWords p{
+  text-align: center;
+  border-bottom: 1px solid #999;
+  margin: 0;
+  padding-bottom: 5px;
+}
+.consigneeBox ul{
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding:5px;
+    height: 117px;
+}
+.consigneeBox ul li{
+    border-bottom: 1px solid #ccc;
+    padding: 5px;
+}
+.consigneeBox ul li h2{
+    margin: 0;
+}
+.tinAddressBox ul{
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    height: 117px;
+}
+.tinAddressBox ul li{
+    border-bottom: 1px solid #ccc;
+    padding: 5px;
+}
+.tinAddressBox ul li:last-child,.consigneeBox ul li:last-child{
+    border: none;
+}
+.thirdRaw{
+    padding-left: 15px;
+    padding-right:15px;
+}
+.thirdRaw .box {
+  padding-left: 0;
+  padding-right: 0;
+}
+.thirdRaw .box .info{
+  border: 1px solid #ccc;
+  min-height: 60px;
+  height: auto;
+  padding: 2px 6px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+.thirdRaw .box p{
+    /*border:1px solid #ccc;
+    border-radius: 5px;
+    padding: 6px;*/
+    margin-bottom: 0;
+}
+.amountWords{
+    background: #e7e7e7;
+    text-transform: capitalize;
+    font-size: 12px;
+    padding:12px !important;
+}
+.compVatTin p.vats b{
+    width: 180px;
+    float: left;
+}
+.terms ul{
+    padding-left:20px;
+    list-style: decimal;
+}
+.terms ul li{
+    font-size: 10px;
+}
+.bankDetails{
+    background-color: #f3c200;
+    padding:0px;
+}
+.bankDetails p{
+    font-weight: bold;
+    color: #f00;
+    font-size: 12px; 
+    margin: 0;
+    text-shadow: 0 0 1px #fff;
+    position: relative;
+    left: 10px;   
+}
+.align-right{
+    text-align: right;
+}
+.align-center{
+    text-align: center;
+}
+.certNumbers{
+    width: 20% !important;
+    font-size: 10px;
+    text-align: center;
+}
+
+@page { size: auto;  margin:25px 15px 20px 15px; }
+
+@media print {
+  .portlet.light{
+    padding-top: 0 !important;
+  }
+  .invoice .invoice-logo p {
+    padding: 0;
+    font-size: 25px;
+    line-height: 25px;
+    text-align: center;
+    margin-bottom: 0;
+  }
+  .amountWords{
+      background-color: #e7e7e7 !important;
+      -webkit-print-color-adjust: exact; 
+  }
+  .bankDetails{
+      background-color: #f3c200 !important;
+      -webkit-print-color-adjust: exact; 
+      color: #f00 !important;
+  }
+  .bankDetails p{
+      color: #f00 !important;
+  }
+  .invoice table tr th {
+      background:#ED6118 !important;
+      -webkit-print-color-adjust: exact; 
+      color: #fff !important;
+  }
+  .bankRupeesWords{
+    background: #e7e7e7 !important;
+    -webkit-print-color-adjust: exact; 
+  }
+  .bankRupeesWords hr{
+    border-color: #999 !important;
+    -webkit-print-color-adjust: exact; 
+  }
+  .certNumbers{
+      font-size: 8px;
+      text-align: center;
+  }
+}
